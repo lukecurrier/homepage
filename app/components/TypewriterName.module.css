@@ -12,19 +12,21 @@
 }
 
 .typed {
-  display: inline-block;
-  white-space: pre;
+  display: inline-flex;
+  align-items: baseline;
+  white-space: nowrap;
 }
 
 .cursor {
   display: inline-block;
-  width: 2px;
+  flex: 0 0 6px;
+  width: 6px;
   height: 0.9em;
   margin-left: 3px;
   vertical-align: -0.05em;
   background-color: currentColor;
   opacity: 1;
-  animation: blink 1s step-end infinite;
+  animation: blink 1.2s step-end infinite;
 }
 
 .solid {
@@ -49,4 +51,12 @@
     animation: none;
     opacity: 0;
   }
+}
+
+.heading {
+  font-size: clamp(2.25rem, 5vw, 4.5rem);
+  font-weight: 500;
+  line-height: 1.0;
+  letter-spacing: -0.04em;
+  margin: 0;
 }

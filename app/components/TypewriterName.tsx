@@ -15,10 +15,10 @@ type Props = {
 const TYPE_MIN = 60; // ms between typed characters (random between min and max)
 const TYPE_MAX = 130;
 const REPEAT_DELAY = 420; // ms between the first backspace and the key starting to repeat
-const REPEAT_RATE = 40; // ms per character once the key is repeating
+const REPEAT_RATE = 50; // ms per character once the key is repeating
 const EMPTY_PAUSE = 500; // ms the empty line blinks before the next font starts typing
 
-export default function TypewriterName({ text, fonts, hold = 10000, className }: Props) {
+export default function TypewriterName({ text, fonts, hold = 3000, className }: Props) {
   const [count, setCount] = useState(0); // characters currently shown
   const [font, setFont] = useState(fonts[0]);
   const [busy, setBusy] = useState(false); // true while typing or deleting: the cursor stays solid
@@ -92,13 +92,13 @@ export default function TypewriterName({ text, fonts, hold = 10000, className }:
   }, [text, fonts, hold]);
 
   return (
-    <h1 className={className}>
+    <h2 className={className}>
       {/* Real text for screen readers, search engines and copy/paste. */}
       <span className={styles.sr}>{text}</span>
-      <span className={styles.typed} aria-hidden="true" style={{ fontFamily: `var(${font}), serif` }}>
+      <span className={styles.heading} aria-hidden="true" style={{ fontFamily: `var(${font}), serif` }}>
         {text.slice(0, count)}
         <span className={`${styles.cursor} ${busy ? styles.solid : ''}`} />
       </span>
-    </h1>
+    </h2>
   );
 }

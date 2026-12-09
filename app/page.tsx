@@ -36,7 +36,8 @@ export default function Home() {
     <div className={styles.page}>
       <div className={styles.wrap}>
         <aside className={styles.aside}>
-          <TypewriterName text={profile.name} fonts={["font-sans", "font-mono"]} />
+          <h1 className={styles.name}>{profile.name}</h1>
+          {/* <TypewriterName text={profile.name} fonts={["--font-one", "--font-two", "--font-five"]} /> */}
           <nav className={styles.links} aria-label="Contact">
             {profile.links.map((l) => (
               <a key={l.label} href={l.href} target="blank">
