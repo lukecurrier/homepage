@@ -1,12 +1,10 @@
 import type { Metadata } from "next";
 import type { CSSProperties } from "react";
 import Image from "next/image";
-import { Hanken_Grotesk, Newsreader } from "next/font/google";
 import styles from "./page.module.css";
 import { profile, work, projects, education, type Entry } from "./portfolio-data";
 
-const sans = Hanken_Grotesk({ subsets: ["latin"], variable: "--font-sans" });
-const serif = Newsreader({ subsets: ["latin"], variable: "--font-serif" });
+import TypewriterName from "./components/TypewriterName";
 
 export const metadata: Metadata = { title: profile.name };
 
@@ -35,10 +33,10 @@ function Row({ entry }: { entry: Entry }) {
 
 export default function Home() {
   return (
-    <div className={`${sans.variable} ${serif.variable} ${styles.page}`}>
+    <div className={styles.page}>
       <div className={styles.wrap}>
         <aside className={styles.aside}>
-          <h1 className={styles.name}>{profile.name}</h1>
+          <TypewriterName text={profile.name} fonts={["font-sans", "font-mono"]} />
           <nav className={styles.links} aria-label="Contact">
             {profile.links.map((l) => (
               <a key={l.label} href={l.href} target="blank">

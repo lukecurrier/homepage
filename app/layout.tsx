@@ -1,17 +1,24 @@
-
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Alegreya_Sans, DM_Sans, Eczar } from "next/font/google";
 import { GoogleTagManager } from "@next/third-parties/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const fontOne = Eczar({
+  variable: "--font-one",
   subsets: ["latin"],
+  weight: "500",
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const fontTwo = Alegreya_Sans({
+  variable: "--font-two",
   subsets: ["latin"],
+  weight: "400",
+});
+
+const fontThree = DM_Sans({
+  variable: "--font-three",
+  subsets: ["latin"],
+  weight: "400",
 });
 
 export const metadata: Metadata = {
@@ -23,7 +30,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${fontOne.variable} ${fontTwo.variable} ${fontThree.variable} h-full antialiased`}
     >
       <GoogleTagManager gtmId="GTM-T79DKK4G" />
       <body className="min-h-full flex flex-col">
