@@ -5,10 +5,10 @@
 
 .page {
   /* Light mode: warm eggshell */
-  --bg: #22221F;
-  --fg: #EAE6DC;
-  --mute: #A6A195;
-  --line: #414039;
+  --bg: #F3F0E8;
+  --fg: #292820;
+  --mute: #777469;
+  --line: #DDD8CC;
 
   min-height: 100vh;
   background: var(--bg);
@@ -24,10 +24,10 @@
 /* Dark mode */
 @media (prefers-color-scheme: dark) {
   .page {
-    --bg: #F3F0E8;
-    --fg: #292820;
-    --mute: #777469;
-    --line: #DDD8CC;
+    --bg: #22221F;
+    --fg: #EAE6DC;
+    --mute: #A6A195;
+    --line: #414039;
   }
 }
 
