@@ -5,6 +5,7 @@ const nextConfig: NextConfig = {
   experimental: {
     agentFeedback: false,
   },
+  agentRules: false,
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {
