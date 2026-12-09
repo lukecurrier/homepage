@@ -1,15 +1,6 @@
 
-:global(body) {
-  margin: 0;
-}
 
 .page {
-  /* Light mode: warm eggshell */
-  --bg: #F3F0E8;
-  --fg: #292820;
-  --mute: #777469;
-  --line: #DDD8CC;
-
   min-height: 100vh;
   background: var(--bg);
   color: var(--fg);
@@ -19,16 +10,6 @@
   padding-bottom: env(safe-area-inset-bottom, 0px);
 
   transition: background-color 200ms ease, color 200ms ease;
-}
-
-/* Dark mode */
-@media (prefers-color-scheme: dark) {
-  .page {
-    --bg: #22221F;
-    --fg: #EAE6DC;
-    --mute: #A6A195;
-    --line: #414039;
-  }
 }
 
 .page *,

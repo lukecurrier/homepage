@@ -1,0 +1,78 @@
+.stage {
+  /* default so next/image sees a real height before the effect runs */
+  --w: max(150px, min(40vw, 50dvh, 440px));
+  position: relative;
+  height: 100dvh;
+  overflow: hidden;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  overscroll-behavior: none;
+}
+
+.stage:not([data-ready]) .card {
+  visibility: hidden; /* avoid a flash of stacked cards before layout */
+}
+
+.drag {
+  cursor: grabbing;
+}
+
+.ring {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+  will-change: transform;
+}
+
+.card {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: var(--w);
+  height: calc(var(--w) * 0.8);
+  margin: calc(var(--w) * -0.4) 0 0 calc(var(--w) / -2);
+  border-radius: 4px;
+  overflow: hidden;
+  will-change: transform, opacity;
+  -webkit-user-drag: none;
+}
+
+.card {
+  cursor: pointer;
+}
+
+.card img {
+  object-fit: cover;
+}
+
+.card:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.caption {
+  position: fixed;
+  left: clamp(20px, 4vw, 56px);
+  bottom: calc(28px + env(safe-area-inset-bottom, 0px));
+  max-width: 38vw;
+  pointer-events: none;
+  color: var(--foreground, #1b1a17);
+}
+
+.caption b {
+  display: block;
+  font-size: clamp(22px, 4.2vw, 56px);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+}
+
+.caption small {
+  display: block;
+  margin-top: 8px;
+  opacity: 0.6;
+}
