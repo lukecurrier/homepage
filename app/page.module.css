@@ -1,12 +1,14 @@
+
 :global(body) {
   margin: 0;
 }
 
 .page {
-  --bg: #ffffff;
-  --fg: #1c1c1e;
-  --mute: #6e6e73;
-  --line: #e6e6e8;
+  /* Light mode: warm eggshell */
+  --bg: #F3F0E8;
+  --fg: #292820;
+  --mute: #777469;
+  --line: #DDD8CC;
 
   min-height: 100vh;
   background: var(--bg);
@@ -15,14 +17,17 @@
   -webkit-font-smoothing: antialiased;
   padding-top: env(safe-area-inset-top, 0px);
   padding-bottom: env(safe-area-inset-bottom, 0px);
+
+  transition: background-color 200ms ease, color 200ms ease;
 }
 
-@media (prefers-color-scheme: light) {
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
   .page {
-    --bg: #161618;
-    --fg: #f2f2f4;
-    --mute: #98989f;
-    --line: #2b2b2e;
+    --bg: #22221F;
+    --fg: #EAE6DC;
+    --mute: #A6A195;
+    --line: #414039;
   }
 }
 
