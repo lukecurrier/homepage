@@ -30,7 +30,7 @@ export const work: Entry[] = [
     line: "Owned an internal media application, scaled an experimentation platform by 4x, and researched internal AI development tooling.",
     dates: "May 2025 - October 2026",
     href: "https://apple.com",
-    color: "#3d3d48",
+    color: "#575778",
     logo: "/logos/applelogo.svg.png"
   },
   {
