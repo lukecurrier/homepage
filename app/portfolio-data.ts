@@ -16,6 +16,7 @@ export type Entry = {
 export const profile = {
   name: "Luke Currier",
   links: [
+    { label: "Substack", href: "https://www.substack.com/lukecurrier" },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/lukescurrier/" },
     { label: "GitHub", href: "https://github.com/lukecurrier" },
     { label: "Resume", href: "/resume.pdf" },
