@@ -8,8 +8,8 @@ import { simulate, type Params, type Result } from "./simulate";
 
 const COLORS = ["#ff5d73", "#ffb347", "#ffd93d", "#4cd9a0", "#35c2e8", "#5b7cff", "#a56bff", "#ff6bd6"];
 const MAX_N = 8;
-const INITIAL = "Full Ultimatum";
-const DEFAULTS: Params = { mu: 0, r: 0, runs: 10, maxgen: 1000, start: "random", custom: "", shift: true };
+const INITIAL = "Mini Ultimatum";
+const DEFAULTS: Params = { mu: 0, r: 0, runs: 8, maxgen: 1000, start: "random", custom: "", shift: true };
 
 const toCells = (m: number[][]) => m.map((row) => row.map(String));
 const labelsFor = (n: number, l?: string[]) => Array.from({ length: n }, (_, i) => l?.[i] ?? `S${i + 1}`);
