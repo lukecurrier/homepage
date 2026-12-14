@@ -66,7 +66,7 @@ export const projects: Entry[] = [
     title: "Replicator Dynamics Modeling",
     line: "A game theory engine built to help non-technical philosophical researchers model evolutionary systems.",
     dates: "2024",
-    href: "/projects/dtrd",
+    href: "/professional/projects/dtrd",
     color: "#2f6bff",
   },
   {
